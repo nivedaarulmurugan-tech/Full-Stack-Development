@@ -1,0 +1,43 @@
+
+[
+  {
+    "id": 1,
+    "title": "The Art of Simple Living",
+    "category": "Lifestyle",
+    "author": "Nive",
+    "date": "December 10, 2026",
+    "description": "Discover how simple habits can bring peace and happiness into everyday life."
+  },
+  {
+    "id": 2,
+    "title": "Healthy Skin, Happy You",
+    "category": "Beauty",
+    "author": "Nive",
+    "date": "December 12, 2026",
+    "description": "Learn simple skincare habits to keep your skin fresh and glowing."
+  },
+  {
+    "id": 3,
+    "title": "Exploring the World of Technology",
+    "category": "Technology",
+    "author": "Nive",
+    "date": "December 14, 2026",
+    "description": "Technology is changing our world. Explore some interesting innovations."
+  },
+  {
+    "id": 4,
+    "title": "A Beginner's Guide to Reading",
+    "category": "Lifestyle",
+    "author": "Nive",
+    "date": "December 15, 2026",
+    "description": "Start your reading journey with simple tips and enjoyable books."
+  },
+  {
+    "id": 5,
+    "title": "Everyday Beauty Essentials",
+    "category": "Beauty",
+    "author": "Nive",
+    "date": "December 16, 2026",
+    "description": "Explore easy beauty essentials that fit into your daily routine."
+  }
+]
